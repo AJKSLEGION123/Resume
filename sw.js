@@ -1,37 +1,8 @@
-const CACHE_NAME = 'paveltyo-v4';
-const BASE = self.registration.scope;
-const ASSETS = [
-  '',
-  'index.html',
-  'styles.css',
-  'main.js',
-  'PAVEL_TYO_CV.pdf',
-  'manifest.json'
-].map(p => new URL(p, BASE).href);
-
-self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(ASSETS)));
-  self.skipWaiting();
-});
-
-self.addEventListener('activate', e => {
-  e.waitUntil(
-    caches.keys().then(keys =>
-      Promise.all(keys.filter(k => k !== CACHE_NAME).map(k => caches.delete(k)))
-    )
-  );
-  self.clients.claim();
-});
-
-self.addEventListener('fetch', e => {
-  if (e.request.method !== 'GET') return;
-  e.respondWith(
-    fetch(e.request)
-      .then(r => {
-        const clone = r.clone();
-        caches.open(CACHE_NAME).then(c => c.put(e.request, clone));
-        return r;
-      })
-      .catch(() => caches.match(e.request))
-  );
-});
+// The site no longer uses a service worker. This one removes the old cache, so returning visitors get the current page.
+self.addEventListener('install', () => self.skipWaiting());
+self.addEventListener('activate', e => e.waitUntil(
+  caches.keys().then(k => Promise.all(k.map(n => caches.delete(n))))
+    .then(() => self.registration.unregister())
+    .then(() => self.clients.matchAll({ type: 'window' }))
+    .then(c => c.forEach(w => w.navigate(w.url)))
+));

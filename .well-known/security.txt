@@ -1,4 +1,4 @@
 Contact: mailto:pavelte382@gmail.com
-Contact: https://t.me/xCYRAXx1
+Contact: https://t.me/SSLEADS1
 Preferred-Languages: ru, en
-Canonical: https://paveltyo.com/.well-known/security.txt
+Canonical: https://ajkslegion123.github.io/Resume/.well-known/security.txt
