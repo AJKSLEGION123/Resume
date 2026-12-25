@@ -3,8 +3,8 @@
 > AI engineer from Almaty, Kazakhstan (UTC+5). Builds LLM agents, document search, WhatsApp and Telegram bots, CRM and 1C integrations. Looking for a remote role: full-time or a long-term contract.
 
 ## Experience
-- October 2026 to now: AI Engineer, technical owner of the core (contract), WhatsApp AI-receptionist platform for clinics
-- June 2024 to now: AI Engineer / Automation Architect, V-OIL, Almaty
+- October 2026 to December 2026: AI Engineer, technical owner of the core (contract), WhatsApp AI-receptionist platform for clinics
+- June 2024 to December 2026: AI Engineer / Automation Architect, V-OIL, Almaty
 - June 2026: AI Engineer (contract), residential real-estate developer
 - January 2023 to May 2024: Automation & Integration Engineer, V-OIL, Almaty
 
